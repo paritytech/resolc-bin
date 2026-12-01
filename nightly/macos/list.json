@@ -1509,6 +1509,16 @@
             "sha256": "f1b1d0842080cce8288aa1bbcd8916fe325fe57882b387b7ea7d88b0de3e46a5",
             "firstSolcVersion": "0.8.0",
             "lastSolcVersion": "0.8.39"
+        },
+        {
+            "name": "resolc-universal-apple-darwin",
+            "version": "1.5.0-nightly.2026.12.1",
+            "build": "commit.2591b3d9",
+            "longVersion": "1.5.0-nightly.2026.12.1+commit.2591b3d9",
+            "url": "https://github.com/paritytech/revive/actions/runs/46553022368/artifacts/15441942615",
+            "sha256": "47340a263ba070ee149c72b453598bcc3c56162db1e05e33ee8eb8ef5be29188",
+            "firstSolcVersion": "0.8.0",
+            "lastSolcVersion": "0.8.39"
         }
     ],
     "releases": {
@@ -1662,7 +1672,8 @@
         "1.5.0-nightly.2026.11.21": "resolc-universal-apple-darwin+1.5.0-nightly.2026.11.21+commit.019193b7",
         "1.5.0-nightly.2026.11.25": "resolc-universal-apple-darwin+1.5.0-nightly.2026.11.25+commit.3937997d",
         "1.5.0-nightly.2026.11.27": "resolc-universal-apple-darwin+1.5.0-nightly.2026.11.27+commit.aa6f9a6e",
-        "1.5.0-nightly.2026.11.28": "resolc-universal-apple-darwin+1.5.0-nightly.2026.11.28+commit.04e8decf"
+        "1.5.0-nightly.2026.11.28": "resolc-universal-apple-darwin+1.5.0-nightly.2026.11.28+commit.04e8decf",
+        "1.5.0-nightly.2026.12.1": "resolc-universal-apple-darwin+1.5.0-nightly.2026.12.1+commit.2591b3d9"
     },
-    "latestRelease": "1.5.0-nightly.2026.11.28"
+    "latestRelease": "1.5.0-nightly.2026.12.1"
 }
