@@ -749,6 +749,16 @@
             "sha256": "5a90bd84078cbe3ce8590fbe5ed7e5c0c8212e6456339c763cd139912d9a8590",
             "firstSolcVersion": "0.8.0",
             "lastSolcVersion": "0.8.39"
+        },
+        {
+            "name": "resolc-web.js",
+            "version": "1.5.0-nightly.2026.12.2",
+            "build": "commit.1f63dccc",
+            "longVersion": "1.5.0-nightly.2026.12.2+commit.1f63dccc",
+            "url": "https://github.com/paritytech/revive/actions/runs/46786628779/artifacts/15560111788",
+            "sha256": "e2d574c91bd714b0692ee3a982172456342094c33a84a27650e6ab78d37f7410",
+            "firstSolcVersion": "0.8.0",
+            "lastSolcVersion": "0.8.39"
         }
     ],
     "releases": {
@@ -826,7 +836,8 @@
         "1.5.0-nightly.2026.11.25": "resolc-web.js+1.5.0-nightly.2026.11.25+commit.3937997d",
         "1.5.0-nightly.2026.11.27": "resolc-web.js+1.5.0-nightly.2026.11.27+commit.aa6f9a6e",
         "1.5.0-nightly.2026.11.28": "resolc-web.js+1.5.0-nightly.2026.11.28+commit.04e8decf",
-        "1.5.0-nightly.2026.12.1": "resolc-web.js+1.5.0-nightly.2026.12.1+commit.2591b3d9"
+        "1.5.0-nightly.2026.12.1": "resolc-web.js+1.5.0-nightly.2026.12.1+commit.2591b3d9",
+        "1.5.0-nightly.2026.12.2": "resolc-web.js+1.5.0-nightly.2026.12.2+commit.1f63dccc"
     },
-    "latestRelease": "1.5.0-nightly.2026.12.1"
+    "latestRelease": "1.5.0-nightly.2026.12.2"
 }
