@@ -1539,6 +1539,16 @@
             "sha256": "3487616c9bf8f6f013982b63905399f7232c07cff00206c167f72a78c0f89032",
             "firstSolcVersion": "0.8.0",
             "lastSolcVersion": "0.8.39"
+        },
+        {
+            "name": "resolc-x86_64-pc-windows-msvc",
+            "version": "1.5.0-nightly.2026.12.9",
+            "build": "commit.9a18e44f",
+            "longVersion": "1.5.0-nightly.2026.12.9+commit.9a18e44f",
+            "url": "https://github.com/paritytech/revive/actions/runs/48202555563/artifacts/16235249754",
+            "sha256": "ef235d3087c978db9ae60c13410787aa5540223334168426de3052956bef735e",
+            "firstSolcVersion": "0.8.0",
+            "lastSolcVersion": "0.8.39"
         }
     ],
     "releases": {
@@ -1695,7 +1705,8 @@
         "1.5.0-nightly.2026.11.28": "resolc-x86_64-pc-windows-msvc+1.5.0-nightly.2026.11.28+commit.04e8decf",
         "1.5.0-nightly.2026.12.1": "resolc-x86_64-pc-windows-msvc+1.5.0-nightly.2026.12.1+commit.2591b3d9",
         "1.5.0-nightly.2026.12.2": "resolc-x86_64-pc-windows-msvc+1.5.0-nightly.2026.12.2+commit.1f63dccc",
-        "1.5.0-nightly.2026.12.5": "resolc-x86_64-pc-windows-msvc+1.5.0-nightly.2026.12.5+commit.7abe0f95"
+        "1.5.0-nightly.2026.12.5": "resolc-x86_64-pc-windows-msvc+1.5.0-nightly.2026.12.5+commit.7abe0f95",
+        "1.5.0-nightly.2026.12.9": "resolc-x86_64-pc-windows-msvc+1.5.0-nightly.2026.12.9+commit.9a18e44f"
     },
-    "latestRelease": "1.5.0-nightly.2026.12.5"
+    "latestRelease": "1.5.0-nightly.2026.12.9"
 }
