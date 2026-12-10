@@ -116,6 +116,7 @@ The information is synced with the [resolc-bin GitHub repository](https://github
 | [resolc-x86_64-unknown-linux-musl 1.5.0-nightly.2026.12.9+commit.9a18e44f](https://github.com/paritytech/revive/actions/runs/48202555563/artifacts/16236728572) | 0.8.0 - 0.8.39 | `fe09785c8e1680ac...` |
 | [resolc-x86_64-unknown-linux-musl 1.5.0-nightly.2026.12.5+commit.7abe0f95](https://github.com/paritytech/revive/actions/runs/47459586536/artifacts/15905533006) | 0.8.0 - 0.8.39 | `70936a362ea8c4ec...` |
 | [resolc-x86_64-unknown-linux-musl 1.5.0-nightly.2026.12.2+commit.1f63dccc](https://github.com/paritytech/revive/actions/runs/46786628779/artifacts/15560156681) | 0.8.0 - 0.8.39 | `341ce8681d38f7ac...` |
+| [resolc-x86_64-unknown-linux-musl 1.5.0-nightly.2026.12.10+commit.1a2d8c87](https://github.com/paritytech/revive/actions/runs/48447049030/artifacts/16355710224) | 0.8.0 - 0.8.39 | `30535286d1b08a32...` |
 | [resolc-x86_64-unknown-linux-musl 1.5.0-nightly.2026.12.1+commit.2591b3d9](https://github.com/paritytech/revive/actions/runs/46553022368/artifacts/15441617928) | 0.8.0 - 0.8.39 | `a1591ac0dfd9450c...` |
 | [resolc-x86_64-unknown-linux-musl 1.5.0-nightly.2026.11.7+commit.9c3beac8](https://github.com/paritytech/revive/actions/runs/42322569970/artifacts/13553881571) | 0.8.0 - 0.8.38 | `f190863909d362fb...` |
 | [resolc-x86_64-unknown-linux-musl 1.5.0-nightly.2026.11.6+commit.c583cc67](https://github.com/paritytech/revive/actions/runs/42142106988/artifacts/13467968274) | 0.8.0 - 0.8.38 | `a99517d74c2d5abe...` |
@@ -278,6 +279,7 @@ The information is synced with the [resolc-bin GitHub repository](https://github
 | [resolc-universal-apple-darwin 1.5.0-nightly.2026.12.9+commit.9a18e44f](https://github.com/paritytech/revive/actions/runs/48202555563/artifacts/16251968832) | 0.8.0 - 0.8.39 | `625c5a45c9e557a2...` |
 | [resolc-universal-apple-darwin 1.5.0-nightly.2026.12.5+commit.7abe0f95](https://github.com/paritytech/revive/actions/runs/47459586536/artifacts/15907495596) | 0.8.0 - 0.8.39 | `a009b4a55578926e...` |
 | [resolc-universal-apple-darwin 1.5.0-nightly.2026.12.2+commit.1f63dccc](https://github.com/paritytech/revive/actions/runs/46786628779/artifacts/15558948475) | 0.8.0 - 0.8.39 | `39a8f4e1413f21d0...` |
+| [resolc-universal-apple-darwin 1.5.0-nightly.2026.12.10+commit.1a2d8c87](https://github.com/paritytech/revive/actions/runs/48447049030/artifacts/16355612411) | 0.8.0 - 0.8.39 | `1a8e33ea76578654...` |
 | [resolc-universal-apple-darwin 1.5.0-nightly.2026.12.1+commit.2591b3d9](https://github.com/paritytech/revive/actions/runs/46553022368/artifacts/15441942615) | 0.8.0 - 0.8.39 | `47340a263ba070ee...` |
 | [resolc-universal-apple-darwin 1.5.0-nightly.2026.11.7+commit.9c3beac8](https://github.com/paritytech/revive/actions/runs/42322569970/artifacts/13552899437) | 0.8.0 - 0.8.38 | `b4cb7c993e5febde...` |
 | [resolc-universal-apple-darwin 1.5.0-nightly.2026.11.6+commit.c583cc67](https://github.com/paritytech/revive/actions/runs/42142106988/artifacts/13467674749) | 0.8.0 - 0.8.38 | `ab9cc525675aaa34...` |
@@ -440,6 +442,7 @@ The information is synced with the [resolc-bin GitHub repository](https://github
 | [resolc-web.js 1.5.0-nightly.2026.12.9+commit.9a18e44f](https://github.com/paritytech/revive/actions/runs/48202555563/artifacts/16236467395) | 0.8.0 - 0.8.39 | `6bca3871e0348de4...` |
 | [resolc-web.js 1.5.0-nightly.2026.12.5+commit.7abe0f95](https://github.com/paritytech/revive/actions/runs/47459586536/artifacts/15906454177) | 0.8.0 - 0.8.39 | `93af198ff6f484b3...` |
 | [resolc-web.js 1.5.0-nightly.2026.12.2+commit.1f63dccc](https://github.com/paritytech/revive/actions/runs/46786628779/artifacts/15560111788) | 0.8.0 - 0.8.39 | `e2d574c91bd714b0...` |
+| [resolc-web.js 1.5.0-nightly.2026.12.10+commit.1a2d8c87](https://github.com/paritytech/revive/actions/runs/48447049030/artifacts/16355711854) | 0.8.0 - 0.8.39 | `bcfe322067184963...` |
 | [resolc-web.js 1.5.0-nightly.2026.12.1+commit.2591b3d9](https://github.com/paritytech/revive/actions/runs/46553022368/artifacts/15441952488) | 0.8.0 - 0.8.39 | `5a90bd84078cbe3c...` |
 | [resolc-web.js 1.5.0-nightly.2026.11.7+commit.9c3beac8](https://github.com/paritytech/revive/actions/runs/42322569970/artifacts/13553448506) | 0.8.0 - 0.8.38 | `fabe6a7a8e3beb75...` |
 | [resolc-web.js 1.5.0-nightly.2026.11.6+commit.c583cc67](https://github.com/paritytech/revive/actions/runs/42142106988/artifacts/13466924114) | 0.8.0 - 0.8.38 | `5ee067dfa903668b...` |
@@ -525,6 +528,7 @@ The information is synced with the [resolc-bin GitHub repository](https://github
 | [resolc-x86_64-pc-windows-msvc 1.5.0-nightly.2026.12.9+commit.9a18e44f](https://github.com/paritytech/revive/actions/runs/48202555563/artifacts/16235249754) | 0.8.0 - 0.8.39 | `ef235d3087c978db...` |
 | [resolc-x86_64-pc-windows-msvc 1.5.0-nightly.2026.12.5+commit.7abe0f95](https://github.com/paritytech/revive/actions/runs/47459586536/artifacts/15905863070) | 0.8.0 - 0.8.39 | `3487616c9bf8f6f0...` |
 | [resolc-x86_64-pc-windows-msvc 1.5.0-nightly.2026.12.2+commit.1f63dccc](https://github.com/paritytech/revive/actions/runs/46786628779/artifacts/15560141682) | 0.8.0 - 0.8.39 | `7e9880c97d323e50...` |
+| [resolc-x86_64-pc-windows-msvc 1.5.0-nightly.2026.12.10+commit.1a2d8c87](https://github.com/paritytech/revive/actions/runs/48447049030/artifacts/16354637354) | 0.8.0 - 0.8.39 | `cf9b3adfcdc73e2c...` |
 | [resolc-x86_64-pc-windows-msvc 1.5.0-nightly.2026.12.1+commit.2591b3d9](https://github.com/paritytech/revive/actions/runs/46553022368/artifacts/15441682773) | 0.8.0 - 0.8.39 | `1a933ba209842044...` |
 | [resolc-x86_64-pc-windows-msvc 1.5.0-nightly.2026.11.7+commit.9c3beac8](https://github.com/paritytech/revive/actions/runs/42322569970/artifacts/13553748015) | 0.8.0 - 0.8.38 | `1355e9c5198ca28f...` |
 | [resolc-x86_64-pc-windows-msvc 1.5.0-nightly.2026.11.6+commit.c583cc67](https://github.com/paritytech/revive/actions/runs/42142106988/artifacts/13467644749) | 0.8.0 - 0.8.38 | `f3478447fcd97f1e...` |
