@@ -1559,6 +1559,16 @@
             "sha256": "30535286d1b08a3244b8ba732bc789431c26330032d8bb3fdfcc03dc5c809d7b",
             "firstSolcVersion": "0.8.0",
             "lastSolcVersion": "0.8.39"
+        },
+        {
+            "name": "resolc-x86_64-unknown-linux-musl",
+            "version": "1.5.0-nightly.2026.12.11",
+            "build": "commit.c2ca7861",
+            "longVersion": "1.5.0-nightly.2026.12.11+commit.c2ca7861",
+            "url": "https://github.com/paritytech/revive/actions/runs/48688737060/artifacts/16475462234",
+            "sha256": "f3df73c2d17d53110393f704a8b4c66492e3c2db18b35ec1ba2dbdf65eeeee07",
+            "firstSolcVersion": "0.8.0",
+            "lastSolcVersion": "0.9.0"
         }
     ],
     "releases": {
@@ -1717,7 +1727,8 @@
         "1.5.0-nightly.2026.12.2": "resolc-x86_64-unknown-linux-musl+1.5.0-nightly.2026.12.2+commit.1f63dccc",
         "1.5.0-nightly.2026.12.5": "resolc-x86_64-unknown-linux-musl+1.5.0-nightly.2026.12.5+commit.7abe0f95",
         "1.5.0-nightly.2026.12.9": "resolc-x86_64-unknown-linux-musl+1.5.0-nightly.2026.12.9+commit.9a18e44f",
-        "1.5.0-nightly.2026.12.10": "resolc-x86_64-unknown-linux-musl+1.5.0-nightly.2026.12.10+commit.1a2d8c87"
+        "1.5.0-nightly.2026.12.10": "resolc-x86_64-unknown-linux-musl+1.5.0-nightly.2026.12.10+commit.1a2d8c87",
+        "1.5.0-nightly.2026.12.11": "resolc-x86_64-unknown-linux-musl+1.5.0-nightly.2026.12.11+commit.c2ca7861"
     },
-    "latestRelease": "1.5.0-nightly.2026.12.10"
+    "latestRelease": "1.5.0-nightly.2026.12.11"
 }
